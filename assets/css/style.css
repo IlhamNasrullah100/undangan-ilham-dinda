@@ -1,0 +1,43 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: #f8f7f4; }
+body { margin: 0; background: #f8f7f4; color: #292522; font-family: Georgia, 'Times New Roman', serif; }
+.opening {
+ position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center;
+ padding: 24px; text-align: center; background: rgba(250,249,246,.97);
+ transition: opacity .7s ease, visibility .7s ease;
+}
+.opening.hide { opacity: 0; visibility: hidden; pointer-events: none; }
+.opening-card { width: min(100%, 430px); padding: 38px 24px; border: 1px solid #d9d2c9; background: #fffefa; }
+.kicker { letter-spacing: .22em; font-size: 10px; text-transform: uppercase; color: #7e746b; }
+.names { margin: 22px 0 10px; font-family: 'Brush Script MT', 'Segoe Script', cursive; font-size: clamp(36px, 10vw, 54px); font-weight: 400; }
+.date { letter-spacing: .16em; font-size: 13px; }
+.open-btn { margin-top: 28px; border: 0; padding: 14px 28px; background: #332d29; color: white; letter-spacing: .12em; text-transform: uppercase; font-size: 11px; cursor: pointer; }
+.hint { margin-top: 14px; font-size: 11px; color: #81786f; }
+main { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 0 34px; }
+.page { width: 100%; margin: 0 auto; line-height: 0; background: white; }
+.page img { display: block; width: 100%; height: auto; }
+.music-control {
+ position: fixed; z-index: 5; right: 16px; top: 16px; width: 44px; height: 44px; border-radius: 50%;
+ border: 1px solid #d5cec5; background: rgba(255,255,255,.94); color: #38312c; font-size: 19px;
+ box-shadow: 0 2px 12px rgba(0,0,0,.10); cursor: pointer; display: none;
+}
+.music-control.show { display: block; }
+.link-panel {
+  margin: 0 auto; padding: 22px 18px 28px; text-align: center;
+  background: #fff; color: #6f665e; font-family: Arial, sans-serif;
+  line-height: 1.5; font-size: 13px;
+}
+.link-panel p { margin: 0 0 12px; }
+.short-link {
+  display: inline-block; padding: 11px 22px; border: 1px solid #8b7d70;
+  color: #51463d; background: #fbfaf7; text-decoration: none;
+  letter-spacing: .04em; font-size: 14px;
+}
+.short-link:active { transform: scale(.98); }
+.footer { text-align: center; padding: 22px 12px 0; color: #8b8177; font-size: 10px; letter-spacing: .12em; }
+@media (min-width: 761px) {
+ body { padding: 24px 0; }
+ main { box-shadow: 0 8px 35px rgba(40,30,20,.10); }
+ .page + .page { border-top: 1px solid #eee9e2; }
+}
